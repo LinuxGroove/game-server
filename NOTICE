@@ -1,7 +1,9 @@
 LinuxGroove game server
 Copyright (c) 2026 The LinuxGroove team
 
-Licensed under the Apache License, Version 2.0 (see LICENSE).
+Licensed under the GNU Affero General Public License, version 3 or later (see LICENSE).
+If you run a modified version as a network service, the AGPL asks you to offer its
+users the source of your changes. Commits made before 2026-11-30 were published under the Apache-2.0 license, and copies of them stay under it.
 
 The snap also bundles Nakama (Apache-2.0, The Nakama Authors), PostgreSQL
 (PostgreSQL License, The PostgreSQL Global Development Group) and Caddy

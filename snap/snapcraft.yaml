@@ -23,7 +23,7 @@ description: |
       sudo snap set linuxgroove-game-server domain=api.example.org server-key=<key the games ship>
 
   Docs: https://github.com/LinuxGroove/game-server
-license: Apache-2.0
+license: AGPL-3.0-or-later AND Apache-2.0 AND PostgreSQL
 website: https://github.com/LinuxGroove/game-server
 source-code: https://github.com/LinuxGroove/game-server
 issues: https://github.com/LinuxGroove/game-server/issues

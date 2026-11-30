@@ -94,6 +94,7 @@ restore, splitting the database onto its own machine, updates and monitoring.
 
 ## License
 
-Copyright (c) 2026 The LinuxGroove team. Licensed under Apache-2.0 (see
-[LICENSE](LICENSE) and [NOTICE](NOTICE)). Nakama is Apache-2.0, PostgreSQL is
+Copyright (c) 2026 The LinuxGroove team. Licensed under the GNU Affero General
+Public License, version 3 or later (see [LICENSE](LICENSE) and [NOTICE](NOTICE)): if you
+run a modified server for other people, you share your changes with them. Commits made before 2026-11-30 were published under the Apache-2.0 license, and copies of them stay under it. Nakama is Apache-2.0, PostgreSQL is
 under the PostgreSQL License, and Caddy is Apache-2.0.
